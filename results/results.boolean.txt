@@ -1,0 +1,89 @@
+Phrase Search: "رفع الصلاة"
+---------------------------
+No results
+
+Phrase Search: "طهارة القلب"
+----------------------------
+Doc 1
+
+Phrase Search: "طهارة"
+----------------------
+Doc 1
+Doc 3
+Doc 4
+Doc 5
+Doc 9
+Doc 14
+Doc 15
+Doc 18
+Doc 19
+Doc 20
+Doc 26
+Doc 28
+Doc 35
+
+Proximity Search: الغسل /10 النفساء
+-----------------------------------
+Doc 21
+
+Proximity Search: رفع /1 الحدث
+------------------------------
+Doc 3
+Doc 16
+
+Boolean Search: "طهارة و صلاة"
+------------------------------
+Doc 15
+Doc 18
+Doc 26
+Doc 28
+Doc 35
+
+Boolean Search: "نجاسة أو حدث"
+------------------------------
+Doc 2
+Doc 3
+Doc 14
+Doc 15
+Doc 16
+Doc 18
+Doc 19
+Doc 20
+Doc 26
+Doc 28
+Doc 35
+
+Boolean Search: "طهارة و لا نجاسة"
+----------------------------------
+Doc 1
+Doc 4
+Doc 5
+Doc 9
+Doc 14
+Doc 18
+Doc 26
+
+Boolean Search: "الحدث و لا الحدث"
+----------------------------------
+No results
+
+Boolean Search: "طهارة أو طهارة"
+--------------------------------
+Doc 1
+Doc 3
+Doc 4
+Doc 5
+Doc 9
+Doc 14
+Doc 15
+Doc 18
+Doc 19
+Doc 20
+Doc 26
+Doc 28
+Doc 35
+
+Boolean Search: "طهارة و #1(رفع, الحدث)"
+----------------------------------------
+Doc 3
+

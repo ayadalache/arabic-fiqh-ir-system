@@ -1,0 +1,9 @@
+nltk
+streamlit
+torch
+numpy
+scikit-learn
+transformers
+opencv-python
+pdf2image
+pytesseract
